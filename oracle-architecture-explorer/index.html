@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#060a18" />
+    <style>
+      html,body{margin:0;background:#060a18}
+      #boot-loader{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:radial-gradient(ellipse at center,#0f1a3a 0%,#060a18 70%);color:#cbd5e1;font:500 14px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;z-index:100}
+      #boot-loader .ring{width:44px;height:44px;border-radius:50%;border:3px solid rgba(56,189,248,.2);border-top-color:#38bdf8;animation:oae-spin 1s linear infinite}
+      @keyframes oae-spin{to{transform:rotate(360deg)}}
+      @media (prefers-reduced-motion:reduce){#boot-loader .ring{animation:none}}
+    </style>
+    <meta name="description" content="Learn how the Oracle Database works with an interactive 3D architecture explorer." />
+    <title>Oracle Architecture Explorer</title>
+    <meta name="claude:search" content="An interactive 3D explorer of the Oracle Database architecture for new DBAs. Rotate the instance, SGA, background processes and data files, click any part for an explanation, and play animated walkthroughs of SELECT, UPDATE, COMMIT, CHECKPOINT, LOG SWITCH, connecting, instance startup and crash recovery with a live SCN counter, plus a SQL playground, quizzes, a learning path, comparisons and a glossary. Opens on a slowly rotating hero view with a Start Learning button; falls back to a 2D diagram on phones and weak graphics; captions and keyboard navigation. Dark, glowing 3D diagram with a step timeline and side panel." />
+  </head>
+  <body>
+    <div id="boot-loader" role="status" aria-live="polite"><div class="ring"></div><div>Loading Oracle Architecture Explorer…</div></div>
+    <noscript><p style="color:#e2e8f0;padding:24px;font-family:system-ui">Oracle Architecture Explorer needs JavaScript to run.</p></noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
